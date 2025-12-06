@@ -1,4 +1,14 @@
-# Iris Flower Classification — Task 1  
+# Unemployment Rate Analysis — Task 2
 
-This project trains a machine learning model to classify iris flower species using the Iris dataset.  
-Includes a Jupyter notebook (`iris_classification.ipynb`).  
+## 📄 Project Overview  
+This project analyzes unemployment rate data using Python.  
+Using the dataset provided (or downloaded from the given source), it examines patterns, trends, and insights related to unemployment over time.  
+
+The goals of the project are:  
+- Load and explore the data: inspect variables, clean if necessary.  
+- Perform statistical analysis / exploratory data analysis (EDA) to understand unemployment trends.  
+- Visualize results (plots, charts) to highlight key insights.  
+- Optionally, apply data-science / machine-learning methods (if relevant).  
+
+## 📂 Repository Structure  
+
